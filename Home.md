@@ -1,0 +1,3 @@
+**Mithun Dev** is a wedding photographer, artist and entrepreneur in India. Cited as one of the most influential photographers of the past decade, he is the founder & CEO of Zcodia Technologies and Studios. Launching in 2008, Mithun Dev LIVE quickly emerged as the place where thought leaders & creative minds came together online to share ideas, conversation, and performance.
+
+Web: [Best Photographer in India](http://www.zcodiastudios.com/)
